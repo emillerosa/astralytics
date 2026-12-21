@@ -1,0 +1,129 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-21T21:12:00Z"
+ },
+ "title": "astralytics · the analytical angle",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1100,
+   "title": "brand board"
+  },
+  "landing.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "landing page hero"
+  },
+  "fig01-algorithm.dc.html": {
+   "x": 0,
+   "y": 1700,
+   "w": 1080,
+   "h": 1350,
+   "title": "fig. 01 · your personal algorithm"
+  },
+  "fig02-billionaires.dc.html": {
+   "x": 1160,
+   "y": 1700,
+   "w": 1080,
+   "h": 1350,
+   "title": "fig. 02 · billionaires"
+  },
+  "fig03-the-work.dc.html": {
+   "x": 2320,
+   "y": 1700,
+   "w": 1080,
+   "h": 1350,
+   "title": "fig. 03 · we also do the work"
+  },
+  "fig04-an-inch.dc.html": {
+   "x": 0,
+   "y": 3170,
+   "w": 1080,
+   "h": 1350,
+   "title": "fig. 04 · an inch a day"
+  },
+  "fig05-hack.dc.html": {
+   "x": 1160,
+   "y": 3170,
+   "w": 1080,
+   "h": 1350,
+   "title": "fig. 05 · a hack, not a hobby"
+  },
+  "fig06-same-effort.dc.html": {
+   "x": 2320,
+   "y": 3170,
+   "w": 1080,
+   "h": 1350,
+   "title": "fig. 06 · same effort, different day"
+  },
+  "wordmark-options.dc.html": {
+   "x": 3760,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "the handwritten wordmark"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "wordmark-options.dc.html",
+  "landing.dc.html",
+  "fig01-algorithm.dc.html",
+  "fig02-billionaires.dc.html",
+  "fig03-the-work.dc.html",
+  "fig04-an-inch.dc.html",
+  "fig05-hack.dc.html",
+  "fig06-same-effort.dc.html"
+ ],
+ "notes": {
+  "title": {
+   "x": 0,
+   "y": -330,
+   "text": "the analytical angle · a brand experiment",
+   "kind": "title1",
+   "maxW": 2960
+  },
+  "title2": {
+   "x": 0,
+   "y": 1400,
+   "text": "posts · every post is a figure",
+   "kind": "title1",
+   "maxW": 3400
+  },
+  "why": {
+   "x": 3040,
+   "y": 0,
+   "w": 620,
+   "size": "l",
+   "fill": "gray",
+   "text": "what changes\n\nfrom painted stars and handwriting to engraved diagrams, a book serif and a handwritten wordmark. it reads like an old astronomy plate or a lab notebook: precise, calm, gender-neutral.\n\nwhat stays\n\nink and paper colours, lowercase copy, the star logic, the voice: witty, wise, confident. it just sounds more like strategy than spells."
+  },
+  "cap1": {
+   "x": 3480,
+   "y": 1700,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\nfig. 01\nyour feed has an algorithm. so do you. learn how it works before you try to beat it.\n\nfig. 02\nthe rich have always had advisers. now you have an app.\n\nfig. 03\nmanifesting sets the direction. the work covers the distance."
+  },
+  "cap2": {
+   "x": 3480,
+   "y": 3170,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\nfig. 04\nconsistency compounds. timing tells you when to push.\n\nfig. 05\nyou optimise your sleep, your diet and your calendar. this is the next layer.\n\nfig. 06\nsame pitch, same person, different day. one got a yes."
+  }
+ },
+ "designSystems": []
+}
