@@ -1,0 +1,257 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-21T03:10:00Z"
+ },
+ "title": "astralytics instagram · dec to mar",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1080,
+   "h": 1350,
+   "title": "01 · mon 21 dec · solstice"
+  },
+  "02-fullmoon-xmas.dc.html": {
+   "x": 1160,
+   "y": 0,
+   "w": 1080,
+   "h": 1350,
+   "title": "02 · wed 23 dec · full moon"
+  },
+  "03-on-its-way.dc.html": {
+   "x": 2320,
+   "y": 0,
+   "w": 1080,
+   "h": 1350,
+   "title": "03 · tue 29 dec"
+  },
+  "04-new-year.dc.html": {
+   "x": 0,
+   "y": 1650,
+   "w": 1080,
+   "h": 1350,
+   "title": "04 · fri 1 jan"
+  },
+  "05-new-moon.dc.html": {
+   "x": 1160,
+   "y": 1650,
+   "w": 1080,
+   "h": 1350,
+   "title": "05 · thu 7 jan · new moon"
+  },
+  "06-mars-rx.dc.html": {
+   "x": 2320,
+   "y": 1650,
+   "w": 1080,
+   "h": 1350,
+   "title": "06 · sun 10 jan · mars retrograde"
+  },
+  "07-not-late.dc.html": {
+   "x": 0,
+   "y": 3300,
+   "w": 1080,
+   "h": 1350,
+   "title": "07 · wed 13 jan"
+  },
+  "08-fullmoon-jan.dc.html": {
+   "x": 1160,
+   "y": 3300,
+   "w": 1080,
+   "h": 1350,
+   "title": "08 · fri 22 jan · full moon"
+  },
+  "09-jupiter-cancer.dc.html": {
+   "x": 2320,
+   "y": 3300,
+   "w": 1080,
+   "h": 1350,
+   "title": "09 · mon 25 jan · jupiter enters cancer"
+  },
+  "10-eclipse.dc.html": {
+   "x": 0,
+   "y": 4950,
+   "w": 1080,
+   "h": 1350,
+   "title": "10 · sat 6 feb · ring of fire eclipse"
+  },
+  "11-mercury-rx.dc.html": {
+   "x": 1160,
+   "y": 4950,
+   "w": 1080,
+   "h": 1350,
+   "title": "11 · mon 8 feb · mercury retrograde tomorrow"
+  },
+  "12-whats-mine.dc.html": {
+   "x": 2320,
+   "y": 4950,
+   "w": 1080,
+   "h": 1350,
+   "title": "12 · sat 14 feb · valentine’s"
+  },
+  "13-lunar-eclipse.dc.html": {
+   "x": 0,
+   "y": 6600,
+   "w": 1080,
+   "h": 1350,
+   "title": "13 · sat 20 feb · lunar eclipse"
+  },
+  "14-mercury-direct.dc.html": {
+   "x": 1160,
+   "y": 6600,
+   "w": 1080,
+   "h": 1350,
+   "title": "14 · wed 3 mar · mercury direct"
+  },
+  "15-check-the-dates.dc.html": {
+   "x": 2320,
+   "y": 6600,
+   "w": 1080,
+   "h": 1350,
+   "title": "15 · any day · pin it"
+  },
+  "c1-rising.dc.html": {
+   "x": 0,
+   "y": 8550,
+   "w": 1080,
+   "h": 1350,
+   "title": "c1 · any day · they texted back. a sign. / they didn't. also a sign."
+  },
+  "c2-manifest.dc.html": {
+   "x": 1160,
+   "y": 8550,
+   "w": 1080,
+   "h": 1350,
+   "title": "c2 · any day · manifesting + a calendar = suspiciously good luck"
+  },
+  "c3-mercury.dc.html": {
+   "x": 2320,
+   "y": 8550,
+   "w": 1080,
+   "h": 1350,
+   "title": "c3 · any day · mercury retrograde = rereading the whole chat from 2021"
+  },
+  "c4-right-day.dc.html": {
+   "x": 0,
+   "y": 10200,
+   "w": 1080,
+   "h": 1350,
+   "title": "c4 · any day · one move on the right day > ten on the wrong one"
+  },
+  "c5-horoscope.dc.html": {
+   "x": 1160,
+   "y": 10200,
+   "w": 1080,
+   "h": 1350,
+   "title": "c5 · any day · closure < the block button"
+  },
+  "c6-moons.dc.html": {
+   "x": 2320,
+   "y": 10200,
+   "w": 1080,
+   "h": 1350,
+   "title": "c6 · any day · what i said / what my moon sign meant"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "02-fullmoon-xmas.dc.html",
+  "03-on-its-way.dc.html",
+  "04-new-year.dc.html",
+  "05-new-moon.dc.html",
+  "06-mars-rx.dc.html",
+  "07-not-late.dc.html",
+  "08-fullmoon-jan.dc.html",
+  "09-jupiter-cancer.dc.html",
+  "10-eclipse.dc.html",
+  "11-mercury-rx.dc.html",
+  "12-whats-mine.dc.html",
+  "13-lunar-eclipse.dc.html",
+  "14-mercury-direct.dc.html",
+  "15-check-the-dates.dc.html",
+  "c1-rising.dc.html",
+  "c2-manifest.dc.html",
+  "c3-mercury.dc.html",
+  "c4-right-day.dc.html",
+  "c5-horoscope.dc.html",
+  "c6-moons.dc.html"
+ ],
+ "notes": {
+  "title": {
+   "x": 0,
+   "y": -330,
+   "text": "astralytics on instagram · 21 dec to 3 mar",
+   "kind": "title1",
+   "maxW": 3320
+  },
+  "cap1": {
+   "x": 3480,
+   "y": 0,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\n01 · mon 21 dec\nthe sun stands still at the solstice, then changes direction. a pause isn't losing momentum. it's choosing it.\n\n02 · wed 23 dec\nfull moon on the 23rd. feelings loud, families louder. pick your battles, pass the potatoes.\n\n03 · tue 29 dec\nthe last week of the year is for receiving. save this."
+  },
+  "cap2": {
+   "x": 3480,
+   "y": 1650,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\n04 · fri 1 jan\n2027 doesn't need a new you. it needs you on the right days. astralytics knows which ones, link in bio.\n\n05 · thu 7 jan\nfirst new moon of 2027. write the goal in the past tense. sign it if you have to.\n\n06 · sun 10 jan\nmars is retrograde from 10 jan to 1 apr. review, redo, rebuild. launch in april."
+  },
+  "cap3": {
+   "x": 3480,
+   "y": 3300,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\n07 · wed 13 jan\nfor anyone refreshing the page on their own life.\n\n08 · fri 22 jan\nfull moon today. let it be beautiful from a distance.\n\n09 · mon 25 jan\nin the sidereal sky, jupiter moves into cancer, where it's strongest. this year rewards home, care and people who say what they feel."
+  },
+  "cap4": {
+   "x": 3480,
+   "y": 4950,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\n10 · sat 6 feb\nring of fire eclipse. what leaves now was already halfway out the door. hold it open.\n\n11 · mon 8 feb\nmercury is retrograde from 10 feb to 3 mar. reread before you send. ignore the 'u up'.\n\n12 · sat 14 feb\nvalentine's, for people who don't chase."
+  },
+  "cap5": {
+   "x": 3480,
+   "y": 6600,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\n13 · sat 20 feb\nlunar eclipse in the middle of mercury retrograde. this week is for closing tabs, not opening them.\n\n14 · wed 3 mar\nmercury goes direct today. everything you parked for three weeks: now.\n\n15 · any day, pin it\nastralytics shows you the right day for everything, from your own birth chart. link in bio."
+  },
+  "title2": {
+   "x": 0,
+   "y": 8250,
+   "text": "this or that · post any day",
+   "kind": "title1",
+   "maxW": 3320
+  },
+  "capc1": {
+   "x": 3480,
+   "y": 8550,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\nc1\ni'm not delusional. i'm spiritual.\n\nc2\npeople will call it luck. let them. astralytics picks the dates, link in bio.\n\nc3\nnot to text them. purely for research."
+  },
+  "capc2": {
+   "x": 3480,
+   "y": 10200,
+   "w": 700,
+   "size": "l",
+   "fill": "gray",
+   "text": "captions\n\nc4\neffort is overrated. timing isn't.\n\nc5\nyou were never getting a good answer anyway.\n\nc6\nsubtitles available on request."
+  }
+ },
+ "designSystems": []
+}
