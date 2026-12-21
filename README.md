@@ -7,7 +7,6 @@ your personal cosmic intelligence. a chrome new tab planner built from your birt
 - works out a sidereal (lahiri), whole sign birth chart and the next 12 months of transits in the browser
 - today: the day's move, a chart wheel with live transits, what's in the sky
 - year, calendar, goals, business roadmap, higher self and a "me" page with chart and numerology readings
-- optional mayan sign (dreamspell count)
 - everything is stored in the browser (localStorage). nothing is sent anywhere
 
 ## run it locally
