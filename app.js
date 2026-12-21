@@ -114,7 +114,7 @@ const tick=(id,f,l)=>`<label class="tick"><input type="checkbox" id="${id}-${f}"
 const decl=v=>(v||W.decl).split('\n').filter(x=>x.trim()).map(x=>`<p>${esc(x)}</p>`).join('');
 const her=w=>esc(get('profile').name||(w||'your')+' higher self');
 const hsh=t=>{let h=2166136261;for(const c of t)h=Math.imul(h^c.charCodeAt(0),16777619);return h>>>0};
-const phrase=k=>{const L=W.fortunes[moon(+fromKey(k)).h];return L[hsh((get('profile').date||'')+'|'+k)%L.length]};
+const phrase=k=>{const t=+fromKey(k)+12*36e5,h=hsh((get('profile').date||'')+'|'+k),H=hits(t)[0],U=W.univ,m=moon(t);let a;if(H&&H.s>1.5&&U.pl[H.p])a=U.pl[H.p][H.a=='square'||H.a=='opposite'?1:0][h%3];else{const L=W.fortunes[m.h];a=L[h%L.length]}const ph=PH.find(x=>Math.abs(x.t-t)<1.2*D864);return a+' '+(ph?U.ph[ph.k]:U.sg[SG[Math.floor(K.natal.sun/3000)]][(h>>>4)%3])};
 const evs=(a,n)=>`<ul class="list next">${a.slice(0,n).map(e=>`<li><span class="sm">${wdm(e.t)}</span><span><b>${e.n}</b><br>${e.d}</span></li>`).join('')}</ul>`;
 
 
