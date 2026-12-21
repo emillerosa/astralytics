@@ -6,22 +6,25 @@ Dec 21, 2026 · @emille
 
 **your chart is your algorithm.** astralytics reads your birth chart and the sky like data, then tells you the right day to launch, ask, sign and rest. It opens in every new Chrome tab.
 
-Astrology here is a hack, not a witchy thing. We treat the sky as a timing system: the same way people optimise sleep, training and calendars, this is the next layer. We manifest, and we also do the work.
+Astrology is the planets’ algorithm, and your chart is your personal copy of it. The people who read it aren’t superstitious, they’re early. They use the newest tools and respect the oldest knowledge, and they already know how their story ends: it’s written in the stars. astralytics helps them read ahead, then move first.
 
 The look is an old astronomy plate: thin engraved lines, italic labels, numbered figures, warm paper or black with a fine grain. Nothing glossy, nothing cute, nothing that looks like every other app.
 
 ## Who we talk to
 
-We talk to builders: people who run a business, a side project or their own career, and who optimise everything already. Men and women equally. Many are curious about astrology but would never post a horoscope.
+We talk to the people who see beyond. They’re strategic and they have faith: they plan like analysts and believe like mystics. They’re certain their success is coming, it’s written in the stars, so they’re not anxious about whether. They’re just working out when and how. Men and women, any field, one mindset.
 
-| Who they are | What they already believe | What they’re tired of |
-| --- | --- | --- |
-| Founders and freelancers | timing matters, consistency compounds | hustle-bro motivation |
-| People in tech, finance and creative jobs | systems beat willpower | astrology that looks pink and sparkly |
-| The quietly curious | there might be something in it | being told who they are by their sun sign |
-| Self-optimisers (sleep, training, journaling) | data makes better decisions | vague “trust the universe” advice |
+| They are | What it looks like |
+| --- | --- |
+| One step ahead | they saw it before it was a trend, and they’re already bored of it |
+| Delusionally optimistic | they assume things are working in their favour, and act like it |
+| Strategic believers | faith in the outcome, a plan for the route |
+| Tech-fluent, ancient-curious | new tools on the desk, old books on the shelf |
+| On their own path | they don’t follow the crowd or compare timelines |
+| Self-possessed | they know who they are and don’t explain it |
+| The cool one in the group | the friend everyone asks “how did you know?” |
 
-What they want from us is an edge they can explain to a sceptic: a pattern, a date, a reason to move now or wait. If someone screenshots a post and sends it to a friend who “doesn’t believe in this stuff”, it should still land.
+What they want from us isn’t reassurance. It’s confirmation and an edge: the pattern behind what they already feel, and the date to move on it. Our job is to sound like them on their best day.
 
 ## Visual identity
 
@@ -54,39 +57,40 @@ Backgrounds are flat paper or flat black with a thin grain only: no stains, mott
 
 ## Voice
 
-astralytics sounds like **the navigator**: someone who reads the stars to plan the route, then picks up the oars. Part astronomer’s notebook, part strategy memo. Calm, precise, slightly contrarian, and quietly funny.
+astralytics sounds like **someone who has already read the last page**, and is now very relaxed about the middle. Cool, witty, quietly certain. Part strategist, part believer, always one step ahead of the conversation.
 
 Six principles keep it consistent:
 
-1. **Signal, not spells.** Astrology is information. We state it like a finding (“the window opens tuesday”), never like magic (“the universe is calling you”).
-2. **Dry, not cute.** The humour comes from precision and contrast, never from puns, emojis or exclamation marks. We never explain the joke.
-3. **Behaviour, not identity.** We talk about what people do and when, never who their sign says they are. No “as a scorpio you…”.
-4. **The long game.** Consistency compounds and timing multiplies it. We never promise overnight results.
-5. **Calm confidence.** A finding doesn’t need to shout. No hype, no pleading, no “you’ve got this”.
-6. **Take a position.** One sharp idea per line, the kind people want to argue with or forward: “millionaires don’t follow astrology. billionaires do.”
+1. **Already written.** Success is a when, not an if. We sound certain and unhurried, never anxious, never pleading.
+2. **One step ahead.** If it’s common sense or what everyone is posting, we cut it. We say the thing people will be saying next year.
+3. **Faith and strategy.** Most lines hold both: belief in the outcome and a plan for the route. We manifest, and we do the work.
+4. **Ancient, upgraded.** Old knowledge in modern words. The planets run an algorithm, your chart is your data, the sky keeps a schedule.
+5. **Cool, never trying.** Wit through understatement. No hype, no exclamation marks, no explaining the joke.
+6. **Your own path.** We back the unusual move. We never compare timelines or tell people to follow the crowd.
 
-We are inclusive by sounding neutral, not by sounding like anyone’s group chat: no “babe” or “bestie”, and no “king”, “alpha” or “grind” either.
+We sound like the reader on their best day, not like their group chat: no “babe” or “bestie”, and no “king”, “alpha” or “grind” either.
 
 ## How we sound
 
-The test: would it work printed under a diagram in an old atlas, and would a sceptic still forward it?
+The test: does it sound like someone who already knows how it ends, and would the most sceptical friend still forward it?
 
 | Not us | Us | Why |
 | --- | --- | --- |
-| the universe has big plans for you ✨ | the window opens tuesday. be ready monday. | a date beats a promise |
-| mercury retrograde is ruining my life | mercury retrograde. reread the contract, not the ex. | behaviour, and a dry turn |
-| manifest your dream life, babe | we manifest. we also do the work. | direction plus distance |
-| rise and grind, kings | you don’t win by sprinting for 30 days. you win by moving an inch a day for 10 years. | patience over hype |
-| as a capricorn, you’re so driven | your chart doesn’t decide who you are. it shows when you’re at your best. | behaviour, not identity |
-| full moon energy is so intense!! | full moon tonight. high tide for emotions and for sales. | precise, slightly unexpected |
-| astrology for girlies who love self-care | astrology is a hack, not a hobby. | takes a position |
+| if it’s meant to be, it will be | it’s already written. we’re just reading ahead. | certainty with agency |
+| the universe has big plans for you ✨ | the outcome is decided. the timing is your part. | faith and strategy |
+| manifest your dream life, babe | we manifest. we also do the work. | belief plus effort |
+| rise and grind, kings | you don’t win by sprinting for 30 days. you win by moving an inch a day for 10 years. | calm, long game |
+| mercury retrograde is ruining my life | mercury retrograde. everyone’s panicking. you’re rereading the contract. | one step ahead |
+| full moon energy is so intense!! | full moon tonight. you saw this coming two weeks ago. | cool, never surprised |
+| astrology for girlies who love self-care | the planets run an algorithm. we read it. | ancient, upgraded |
+| everyone’s starting a podcast this year | everyone’s doing it this year. you did it last year. | own path |
 | trust the timing of your life | same effort. different day. different result. | shows the mechanism |
 
-The voice from the first brand still counts where it fits: “i’m not lucky. i’m well timed.” is exactly us.
+“i’m not lucky. i’m well timed.” from the original voice is exactly us.
 
 ## Vocabulary
 
-Our words come from three places: the observatory, the lab and the strategy room. Mixing them is the signature: an old word for the sky next to a modern word for results.
+Our words come from four places: the observatory, the lab, the strategy room and the place where faith lives. Mixing them is the signature: an ancient word next to a modern one, belief next to a plan.
 
 | Field | Words we use |
 | --- | --- |
@@ -94,24 +98,25 @@ Our words come from three places: the observatory, the lab and the strategy room
 | Lab | pattern, signal, data, variable, system, algorithm, test, noise |
 | Strategy room | timing, edge, launch, ship, compound, position, leverage, move, ask |
 | Action | do, send, sign, book, start, stop, wait, rest, push |
+| Belief | written, already, ahead, early, aligned, inevitable, on its way, finds me |
 
 Words we never use, and what to say instead:
 
 | Never | Say instead |
 | --- | --- |
-| universe, cosmos (as a person who wants things) | the sky |
+| universe, cosmos (as a vague promise) | the sky |
 | energy, vibes, frequency | timing, window, pattern |
 | manifest (alone) | manifest, then do the work |
 | goddess, queen, babe, bestie, girlies | nothing: address everyone as “you” |
 | king, alpha, grind, hustle, beast mode | consistency, compounding, the long game |
-| magic, magical, witchy, spell | hack, system, method |
+| magic, magical, witchy, spell | algorithm, system, written |
 | lucky, blessed | well timed |
 | journey, self-care, glow up | progress, rest, the next move |
 | guaranteed, will change your life | better odds, a better day |
 
 ## Copy rules and signature devices
 
-Five devices make a line sound like astralytics. Use one per line, never all at once.
+Six devices make a line sound like astralytics. Use one per line, never all at once.
 
 | Device | How it works | Example |
 | --- | --- | --- |
@@ -120,6 +125,7 @@ Five devices make a line sound like astralytics. Use one per line, never all at 
 | The plain sky, then the turn | name the sky event flatly, then a behaviour | mercury retrograde. reread the contract, not the ex. |
 | The figure caption | name the idea like a scientist labelling a plate | / two paths from the same start / |
 | The calm order | a short instruction with a day in it | send it tuesday. |
+| The already | talk about the good outcome as if it has happened | it’s already on its way. you’re just early. |
 
 Rules for every line:
 
@@ -132,7 +138,7 @@ Rules for every line:
 7. British spelling: optimise, colour, favour.
 8. Gender-neutral always: “you”, “they”, “people”.
 9. Explain astrology for someone who has never heard of it, in one plain sentence, without jargon.
-10. Never say the app is free, never promise results, and never mention the mayan sign in anything public.
+10. Be certain about the person, never about a number: no promised money, partners or dates. Never say the app is free, and never mention the mayan sign in anything public.
 
 ## Formats
 
@@ -140,7 +146,7 @@ Each place has its own job. The voice stays the same; the length changes.
 
 | Where | Job | Length | Example |
 | --- | --- | --- | --- |
-| Post headline | one idea people forward | under 15 words | astrology is a hack, not a hobby. |
+| Post headline | one idea people forward | under 15 words | it’s already written. we’re just reading ahead. |
 | Figure caption | name the diagram, deadpan | 3 to 6 words, between slashes | / the sky, read as a system / |
 | Instagram caption | add one layer the post didn’t say | 2 to 4 short lines | you optimise your sleep, your diet and your calendar. this is the next layer. |
 | App: today | what the day is good for, and one move | 1 to 2 sentences | good day to ask. send the proposal before 3pm. |
@@ -154,37 +160,49 @@ Instagram captions end with a plain line, never a hard sell: “your next good d
 
 Ready-to-use headlines, grouped by idea. Pair each with its own figure.
 
-**Timing is the edge**
+**Already written**
 
+- it’s already written. we’re just reading ahead.
+- i’m not lucky. i’m well timed.
+- the outcome is decided. the timing is your part.
+- what’s yours is already on its way. you’re just early.
+- you’re not behind. you’re on a different orbit.
+
+**One step ahead**
+
+- everyone’s doing it this year. you did it last year.
+- you saw it coming. that’s not luck, that’s literacy.
+- by the time it’s a trend, you’re bored of it.
+- millionaires don’t follow astrology. billionaires do.
+
+**Faith and strategy**
+
+- we manifest. we also do the work.
+- believe like it’s written. plan like it isn’t.
+- faith in the outcome. a calendar for the route.
+- vision boards don’t ship. people do.
+- you don’t win by sprinting for 30 days. you win by moving an inch a day for 10 years.
+
+**Ancient, upgraded**
+
+- the planets run an algorithm. your chart is your copy.
+- the oldest dataset in the world, now in a new tab.
+- sailors crossed oceans with this. you can handle a tuesday.
 - timing is the only edge nobody can copy.
-- you track your steps. track your windows.
-- effort is the input. timing is the multiplier.
-- you don’t need more motivation. you need a better date.
-- not every day is a launch day. we mark the ones that are.
-- strategy is just knowing when.
 
-**Manifest, then work**
+**Your own path**
 
-- manifesting is the brief. the work is the delivery.
-- vision boards don’t ship.
-- the sky sets the window. you still have to climb through it.
-- an inch a day. on the right days, a foot.
-
-**Take a position**
-
-- astrology isn’t a personality. it’s a calendar.
-- your sign isn’t your excuse. it’s your data.
-- it’s not woo. it’s the oldest dataset we have.
-- people who say it’s all random usually launch on random days.
-- sailors used the sky to cross oceans. you use it to check if they’ll text back.
+- you don’t need their timeline. you have your own sky.
+- there’s one copy of your chart. act like it.
+- the crowd moves on monday. you move on thursday.
 
 **Sky events, plainly**
 
-- new moon. quiet start, no announcement.
-- full moon. finish what’s open before you open anything new.
-- eclipse season. read everything twice before you sign it.
-- mercury retrograde. reread the contract, not the ex.
-- moon in your 12th house. close the laptop, decide, then do one thing.
+- new moon. start quietly, announce later.
+- full moon tonight. you saw this coming two weeks ago.
+- mercury retrograde. everyone’s panicking. you’re rereading the contract.
+- eclipse season. things are rearranging in your favour. read before you sign.
+- moon in your 12th house. go quiet, decide, then make one move.
 
 **Figure captions**
 
@@ -202,7 +220,7 @@ Ready-to-use headlines, grouped by idea. Pair each with its own figure.
 - Heavy lines, bold text or thick strokes: if it looks louder than a pen, it’s wrong.
 - Mottled, stained or textured paper: flat paper or black with a thin grain only.
 - Horoscope-style predictions for a whole sign (“leos, this week…”).
-- Fear: no “beware”, “danger” or doom about retrogrades and eclipses.
-- Promises of money, love or success. We give better odds, never guarantees.
+- Fear or doubt: no “beware”, no doom about retrogrades and eclipses, no “if it works out”. Things are cooperating; we act like it.
+- Specific promises of money, love or dates. We’re sure of where they’re going, never of the exact figure.
 - Gendered address of any kind, girly or bro.
 - Explaining the joke, or adding a second punchline.
