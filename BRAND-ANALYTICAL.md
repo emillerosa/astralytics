@@ -12,7 +12,7 @@ The look is an old astronomy plate: thin engraved lines, italic labels, numbered
 
 ## Who we talk to
 
-We talk to the people who see beyond. They’re strategic and they have faith: they plan like analysts and believe like mystics. They’re certain their success is coming, it’s written in the stars, so they’re not anxious about whether. They’re just working out when and how. Men and women, any field, one mindset.
+We talk to the people who see beyond. They’re strategic and they have faith: they plan like analysts and believe like mystics. They’re certain their success is coming, it’s written in the stars, so they’re not anxious about whether. They’re just working out when and how. And they know the universe rewards audacity, so they ask for more, move first and leap before they feel ready. Men and women, any field, one mindset.
 
 | They are | What it looks like |
 | --- | --- |
@@ -23,6 +23,7 @@ We talk to the people who see beyond. They’re strategic and they have faith: t
 | On their own path | they don’t follow the crowd or compare timelines |
 | Self-possessed | they know who they are and don’t explain it |
 | The cool one in the group | the friend everyone asks “how did you know?” |
+| Audacious | they ask for the bigger number and expect the universe to meet them halfway |
 
 What they want from us isn’t reassurance. It’s confirmation and an edge: the pattern behind what they already feel, and the date to move on it. Our job is to sound like them on their best day.
 
@@ -59,7 +60,7 @@ Backgrounds are flat paper or flat black with a thin grain only: no stains, mott
 
 astralytics sounds like **someone who has already read the last page**, and is now very relaxed about the middle. Cool, witty, quietly certain. Part strategist, part believer, always one step ahead of the conversation.
 
-Six principles keep it consistent:
+Seven principles keep it consistent:
 
 1. **Already written.** Success is a when, not an if. We sound certain and unhurried, never anxious, never pleading.
 2. **One step ahead.** If it’s common sense or what everyone is posting, we cut it. We say the thing people will be saying next year.
@@ -67,6 +68,7 @@ Six principles keep it consistent:
 4. **Ancient, upgraded.** Old knowledge in modern words. The planets run an algorithm, your chart is your data, the sky keeps a schedule.
 5. **Cool, never trying.** Wit through understatement. No hype, no exclamation marks, no explaining the joke.
 6. **Your own path.** We back the unusual move. We never compare timelines or tell people to follow the crowd.
+7. **The universe rewards audacity.** This is the core belief. We encourage the bold ask, the early launch and the leap, and we say it like a known law, not a pep talk.
 
 We sound like the reader on their best day, not like their group chat: no “babe” or “bestie”, and no “king”, “alpha” or “grind” either.
 
@@ -98,13 +100,13 @@ Our words come from four places: the observatory, the lab, the strategy room and
 | Lab | pattern, signal, data, variable, system, algorithm, test, noise |
 | Strategy room | timing, edge, launch, ship, compound, position, leverage, move, ask |
 | Action | do, send, sign, book, start, stop, wait, rest, push |
-| Belief | written, already, ahead, early, aligned, inevitable, on its way, finds me |
+| Belief | written, already, ahead, early, aligned, inevitable, on its way, finds me, audacity, bold, leap, ask |
 
 Words we never use, and what to say instead:
 
 | Never | Say instead |
 | --- | --- |
-| universe, cosmos (as a vague promise) | the sky |
+| the universe doing it all for you | the universe rewarding the people who move |
 | energy, vibes, frequency | timing, window, pattern |
 | manifest (alone) | manifest, then do the work |
 | goddess, queen, babe, bestie, girlies | nothing: address everyone as “you” |
@@ -167,6 +169,14 @@ Ready-to-use headlines, grouped by idea. Pair each with its own figure.
 - the outcome is decided. the timing is your part.
 - what’s yours is already on its way. you’re just early.
 - you’re not behind. you’re on a different orbit.
+
+**Audacity**
+
+- the universe rewards audacity. ask for the bigger number.
+- the universe rewards audacity. not waiting for permission.
+- ask like it’s already yours. it usually is.
+- the bold move on the right day isn’t a risk. it’s a schedule.
+- fortune favours the well timed and the slightly unreasonable.
 
 **One step ahead**
 
