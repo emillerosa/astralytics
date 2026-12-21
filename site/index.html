@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>astralytics · it's written in the stars</title>
+<title>astralytics · your personal cosmic intelligence</title>
 <meta name="description" content="astralytics: a daily planner to align your days with your birth chart &amp; numerology. a chrome extension for your new tab.">
 <link rel="icon" href="assets/favicon.png">
 <meta property="og:title" content="astralytics"><meta property="og:description" content="your personal cosmic intelligence. a new tab built from your birth chart and numerology."><meta property="og:image" content="assets/icon.png">
@@ -45,12 +45,12 @@ h1{font:400 clamp(30px,3.6vw,60px)/1.18 Man,cursive;text-transform:uppercase;let
 header,footer{position:relative;z-index:2}
 @media(prefers-reduced-motion:reduce){.sky i{animation:none}}
 @media(max-width:900px){.sky i{display:none}.sky i:nth-child(5),.sky i:nth-child(6),.sky i:nth-child(10){display:block}}
-/* the headline is written in, word by word, like ink; lift when you touch them, and the ink shifts with the cursor */
+/* the headline: words arrive one by one, lift when you touch them, and the ink shifts with the cursor */
 #hero{background:none;-webkit-text-fill-color:initial}
-#hero .wd{display:inline-block;background:url(assets/wash-l.webp) var(--bx,0) var(--by,0)/420px,linear-gradient(var(--ink),var(--ink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;clip-path:inset(-20% 100% -20% 0);animation:write .55s cubic-bezier(.45,.05,.4,1) forwards;animation-delay:calc(var(--i)*.28s + .2s);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+#hero .wd{display:inline-block;background:url(assets/wash-l.webp) var(--bx,0) var(--by,0)/420px,linear-gradient(var(--ink),var(--ink));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;opacity:0;transform:translateY(18px) rotate(-2deg);animation:rise .9s cubic-bezier(.2,.8,.3,1) forwards;animation-delay:calc(var(--i)*.12s + .15s);transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
 #hero .wd:hover{transform:translateY(-6px) rotate(-2deg)}
-@keyframes write{to{clip-path:inset(-20% -6% -20% 0)}}
-@media(prefers-reduced-motion:reduce){#hero .wd{animation:none;clip-path:none}}
+@keyframes rise{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#hero .wd{animation:none;opacity:1;transform:none}}
 footer{min-height:44px;font-size:14px;color:var(--soft)}footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 :focus-visible{outline:2px dashed var(--ink);outline-offset:4px}
 @media(max-width:900px){body{overflow-x:hidden;overflow-y:auto}h1{font-size:9vw}footer{flex-direction:column-reverse;justify-content:center;gap:2px;text-align:center;padding:8px 0}#contact h1{font-size:14vw}.mark b{font-size:15px}.mark svg{width:24px;height:24px}nav{gap:10px}nav a{font-size:14px}.ig-long{display:none}.sheet{position:relative;inset:auto;min-height:100vh;padding:16px 18px 10px}#home{white-space:normal}#home h1{width:auto;max-width:100%}#home{padding:24px 0}nav{gap:14px}}
