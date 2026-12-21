@@ -5,14 +5,14 @@ const keyNow=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMont
 const loadS=()=>{try{return JSON.parse(localStorage.getItem(LS))||{}}catch{return{}}};
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function setupForm(p,inApp){p=p||{};return`<div class="setup two">
- <div class="stack">${inApp?'<h2>your details</h2><p>change anything and your sky is worked out again. your goals and to-dos stay.</p>':'<h1>astralytics</h1><p class="ld">your personal cosmic intelligence.</p><p>a daily plan built from your birth chart, your numbers and, if you like, your mayan sign. it opens every time you open a new tab.</p>'}<p class="sm">everything stays in this browser. nothing is sent anywhere.</p></div>
+ <div class="stack">${inApp?'<h2>your details</h2><p>change anything and your sky is worked out again. your goals and to-dos stay.</p>':'<h1>astralytics</h1><p class="ld">your personal cosmic intelligence.</p><p>a daily plan built from your birth chart and your numbers. it opens every time you open a new tab.</p>'}<p class="sm">everything stays in this browser. nothing is sent anywhere.</p></div>
  <form id="setup" class="stack" autocomplete="off" novalidate>
   <label class="field"><span>what should we call you?</span><input type="text" id="su-first" value="${esc0(p.first)}" maxlength="40"></label>
   <label class="field"><span>full name at birth, for your numbers</span><input type="text" id="su-full" value="${esc0(p.full)}" maxlength="120"></label>
   <div class="row2"><label class="field"><span>date of birth</span><input type="date" id="su-date" value="${esc0(p.date)}" min="1900-01-01" max="${keyNow()}"></label><label class="field"><span>time of birth</span><input type="time" id="su-time" value="${esc0(p.time)}" ${p.date&&!p.time?'disabled':''}></label></div>
   <label class="bz"><input type="checkbox" id="su-notime" ${p.date&&!p.time?'checked':''}><span>i don't know my birth time</span></label>
-  <label class="field"><span>where you were born</span><input type="text" id="su-city" value="${esc0(p.city)}" placeholder="start typing a city" role="combobox" aria-controls="su-list" aria-expanded="false"></label><div id="su-list" class="clist" role="listbox"></div>
-  <label class="bz"><input type="checkbox" id="su-mayan" ${p.mayan?'checked':''}><span>show my mayan sign (dreamspell)</span></label>
+  <label class="field"><span>where you were born</span><input type="text" id="su-city" value="${esc0(p.city)}" placeholder="start typing a city" role="combobox" aria-controls="su-list" aria-expanded="false"></label><div id="su-list" class="clist" role="listbox"></div>   <label class="bz"><input type="checkbox" id="su-biz" ${p.biz?'checked':''}><span>i run a business or a project <span class="sm">(adds a business tab with launch and posting dates)</span></span></label>
+  
   <div class="row"><button class="btn f">${inApp?'save and update my sky':'create my sky'}</button>${inApp?'<button type="button" class="lk" id="su-reset">delete all my data</button>':''}</div><p class="sm su-err" id="su-err" role="alert"></p>
  </form></div>`}
 function wireSetup(inApp){const f=document.getElementById('setup');if(!f)return;const p=loadS().profile||{},$$=id=>document.getElementById(id);
@@ -27,7 +27,7 @@ function wireSetup(inApp){const f=document.getElementById('setup');if(!f)return;
  $$('su-reset')?.addEventListener('click',()=>{if(confirm('delete your birth details, goals and to-dos from this browser? this can\'t be undone.')){localStorage.removeItem(LS);localStorage.removeItem(LSK);location.hash='';location.reload()}});
  f.addEventListener('submit',e=>{e.preventDefault();e.stopPropagation();const err=$$('su-err'),date=$$('su-date').value,nt=$$('su-notime').checked,time=nt?'':$$('su-time').value;
   if(!date){err.textContent='add your date of birth.';return}if(!nt&&!time){err.textContent='add your birth time, or tick "i don\'t know my birth time".';return}if(!pick){err.textContent='pick your birth city from the list.';return}
-  const S=loadS();S.profile={...(S.profile||{}),first:$$('su-first').value.trim(),full:$$('su-full').value.trim(),date,time,city:pick.label,lat:pick.lat,lng:pick.lng,tz:pick.tz,mayan:$$('su-mayan').checked};
+  const S=loadS();S.profile={...(S.profile||{}),first:$$('su-first').value.trim(),full:$$('su-full').value.trim(),date,time,city:pick.label,lat:pick.lat,lng:pick.lng,tz:pick.tz,mayan:false,biz:$$('su-biz').checked};
   try{localStorage.setItem(LS,JSON.stringify(S));localStorage.removeItem(LSK)}catch{err.textContent='this browser won\'t let the extension save. check your settings.';return}
   location.hash='';location.reload()})}
 function showSetup(p){document.documentElement.classList.add('first');document.getElementById('m').innerHTML=`<section class="band"><div class="in">${setupForm(p,0)}</div></section>`;wireSetup(0)}
