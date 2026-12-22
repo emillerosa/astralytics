@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>astralytics · your personal cosmic intelligence</title>
-<meta name="description" content="astralytics: a daily planner to align your days with your birth chart &amp; numerology. a chrome extension for your new tab.">
+<title>astralytics landing page</title>
+<meta name="description" content="astralytics: a tool to align your days with your birth chart &amp; numerology. a chrome extension for your new tab.">
 <link rel="icon" href="assets/favicon.png">
 <meta property="og:title" content="astralytics"><meta property="og:description" content="your personal cosmic intelligence. a new tab built from your birth chart and numerology."><meta property="og:image" content="assets/icon.png">
 <style>
@@ -33,6 +33,7 @@ h1{font:400 clamp(30px,3.6vw,60px)/1.18 Man,cursive;text-transform:uppercase;let
 #contact{max-width:640px;text-align:center;justify-items:center;gap:6px}
 #contact h1{font-size:clamp(46px,6vw,80px)}
 #contact .lead{margin-top:8px}
+.alt{margin-top:22px;font-size:18px}.alt a{text-underline-offset:4px}.alt a:hover{color:var(--soft)}
 .links{display:flex;flex-direction:column;gap:12px;margin-top:26px;width:100%;max-width:380px}
 .links a{display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;border:2px solid var(--ink);border-radius:var(--hand);padding:14px 20px;font-size:18px}
 .links a span{color:var(--soft);font-size:16px}.links a:hover{background:var(--pale)}
@@ -55,18 +56,75 @@ footer{min-height:44px;font-size:17px;color:var(--soft)}footer a{text-decoration
 :focus-visible{outline:2px dashed var(--ink);outline-offset:4px}
 @media(max-width:900px){body{overflow-x:hidden;overflow-y:auto}h1{font-size:9vw}footer{flex-direction:column-reverse;justify-content:center;gap:2px;text-align:center;padding:8px 0;font-size:14px}#contact h1{font-size:14vw}.mark b{font-size:15px}.mark svg{width:24px;height:24px}nav{gap:10px}nav a{font-size:14px}.ig-long{display:none}.sheet{position:relative;inset:auto;min-height:100vh;padding:16px 18px 10px}#home{white-space:normal}#home h1{width:auto;max-width:100%}#home{padding:24px 0}nav{gap:14px}}
 
+/* try it: the app, right here */
+.flow body{overflow-x:hidden;overflow-y:auto;height:auto}.flow .sheet{position:relative;inset:auto;min-height:100vh}.flow .sky{display:none}
+#try{max-width:1180px;padding:20px 0 30px;position:relative;z-index:1}#try [hidden]{display:none!important}
+#try h2{font:400 clamp(27px,3vw,38px)/1.22 Man,cursive;text-transform:uppercase;letter-spacing:.03em;text-wrap:balance;outline:none}#try h3{font:400 20px/1.35 Man,cursive;text-transform:uppercase;letter-spacing:.03em}
+#try .sm{font-size:16px;line-height:1.45;color:var(--soft)}#try button{font:inherit;color:inherit;cursor:pointer;background:none}
+#tform{max-width:460px;width:100%;margin:auto;display:grid;gap:16px}#tform .hd{text-align:center;display:grid;gap:8px;justify-items:center;margin-bottom:6px}#tform h1{font-size:clamp(38px,5vw,60px)}
+#try label.f{display:block}#try label.f>span{display:block;font-size:16px;color:var(--soft);margin-bottom:5px}
+#try input:not([type=checkbox]){width:100%;min-width:0;min-height:50px;font:18px/1.3 Ale,sans-serif;color:var(--ink);padding:9px 14px;border:2px solid var(--mid);border-radius:var(--hand);background:transparent;-webkit-appearance:none;appearance:none}#try input:focus{border-color:var(--ink)}#try input:disabled{opacity:.45}#try ::placeholder{color:var(--soft);opacity:.85}
+.duo2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tk{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}.tk input{-webkit-appearance:none;appearance:none;flex:none;width:25px;height:25px;border:2px solid var(--ink);border-radius:52% 48% 45% 55%/48% 55% 45% 52%;cursor:pointer;position:relative;margin:0}.tk input:checked{border-color:transparent}.tk input:checked::after{content:"";position:absolute;inset:-8px;background:var(--ink);-webkit-mask:url(assets/star2.webp) 50%/contain no-repeat;mask:url(assets/star2.webp) 50%/contain no-repeat}
+#try .go{justify-content:center;border:0;background:var(--ink);color:var(--bg);font:700 19px/1 Ale,sans-serif;margin:4px 0 0;width:100%}#tmsg{min-height:1.45em;text-align:center;font-weight:700}
+#tform .pv{text-align:center}
+.tbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;margin-bottom:18px}.tbar div{display:flex;flex-wrap:wrap;gap:4px}
+#try .tbar button{min-height:44px;padding:6px 16px;border:2px solid transparent;border-radius:var(--hand);color:var(--soft)}#try .tbar button[aria-pressed=true]{background:var(--ink);color:var(--bg)}#try .tbar .rs{text-decoration:underline;text-underline-offset:4px}
+.hm{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}.hm svg{display:block;width:100%;height:auto;overflow:visible}.hm svg .m{font-family:Man,cursive}
+.move{margin-top:16px;padding-top:16px;border-top:3px dotted var(--line)}.move .big{font:400 22px/1.42 Man,cursive;margin:4px 0 8px}
+.lst{list-style:none;padding:0}.lst li{padding:12px 0;border-top:3px dotted var(--line)}.lst li:first-child{border-top:0}.lst b,.lst .sm{display:block}
+.wz{display:flex;flex-wrap:wrap;justify-content:center;gap:0 18px;margin-top:12px}#try .wz button{border:0;border-bottom:2px dotted var(--line);min-height:36px;padding:4px 0;font-size:16px}#try .wz button:hover,#try .wz button[aria-pressed=true]{border-color:var(--ink)}.wz i{font-style:normal;color:var(--soft)}
+[data-pi]{cursor:pointer}.tap .ul{opacity:0}.tap:hover .ul,.tap:focus-visible .ul{opacity:1}.tap:focus-visible{outline:none}
+.dnv{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:14px}#try .dnv button{min-width:44px;height:44px;border:2px solid var(--mid);border-radius:52% 48% 45% 55%/48% 55% 45% 52%}#try .dnv .w{border-radius:var(--hand);padding:0 16px}
+.rd{border:2px solid var(--ink);border-radius:var(--hand);padding:16px 20px;display:grid;gap:9px}.rd header{min-height:0;gap:8px}#try .rd .x{width:44px;height:44px;margin:-8px -12px -8px 0;border:0;font-size:24px}
+.qod{text-align:center;font:400 21px/1.4 Man,cursive;color:var(--soft);max-width:620px;margin:26px auto 0}
+.todo{border-top:3px dotted var(--line);margin-top:28px;padding-top:22px}.todo form{display:flex;gap:10px;margin:12px 0 4px}.todo form input{flex:1}#try .todo form button{border:2px solid var(--ink);border-radius:var(--hand);padding:6px 20px;flex:none}
+.todo .lst li{display:grid;grid-template-columns:37px minmax(0,1fr);align-items:start}.todo .tk{min-height:30px}.todo .dn b{text-decoration:line-through;color:var(--soft)}
+.crd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 44px;margin-top:18px}.crd>div{border-top:3px dotted var(--line);padding:16px 0 20px;display:grid;gap:5px;align-content:start}.crd .num{font:400 52px/1 Man,cursive}
+.keep{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 24px;margin-top:30px;padding-top:22px;border-top:3px dotted var(--line);text-align:center}.keep .cta{margin:0}
+@media(min-width:1000px){.hm{grid-template-columns:minmax(0,300px) minmax(0,1fr) minmax(0,300px);gap:34px;align-items:center}.hm .wz{font-size:15px}}
+@media(max-width:900px){.flow .sheet{min-height:100vh}#try{padding-top:10px}}
+.flow main{place-items:start center}#tform .hd .lead{margin-top:0}#tform{gap:15px}
+.yr{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}.yl{font-size:20px;margin:10px 0 14px;max-width:34em}.yr .lst p{margin-top:3px}.hn{font:400 21px/1.3 Man,cursive!important}#try h4{font:700 18px/1.35 Ale,sans-serif}
+#try .dl{border:0;border-bottom:2px dotted var(--mid);padding:0 0 1px;font:inherit;border-radius:0}#try .dl:hover{border-bottom-color:var(--ink);border-bottom-style:solid}
+.crd.bg{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:0 32px}.crd.bg .sm{font-size:15.5px}
+.mts{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0 18px}#try .mts button{min-height:44px;min-width:56px;padding:6px 12px;border:2px solid transparent;border-radius:var(--hand);color:var(--soft)}#try .mts button[aria-pressed=true]{border-color:var(--ink);color:var(--ink)}.nt{margin-top:18px}
+@media(min-width:900px){.yr{grid-template-columns:repeat(2,minmax(0,1fr));gap:56px}}
+@media(max-width:600px){.mts{display:grid;grid-template-columns:repeat(6,1fr)}#try .mts button{min-width:0;padding:6px 0}#try .tbar button{padding:6px 11px}}
+.todo .mth .lst li{display:block}.mth .lst .sm{margin-top:2px}
+#try .ms{margin-top:22px}
 </style></head>
 <body>
 <div class="sky" aria-hidden="true"><i data-z="0.6" style="--m:url(assets/star1.webp);left:12%;top:22%;width:54px;height:54px;animation-delay:-0.0s"></i><i data-z="1.4" style="--m:url(assets/spk1.webp);left:22%;top:74%;width:22px;height:22px;animation-delay:-1.3s"></i><i data-z="0.8" style="--m:url(assets/star3.webp);left:86%;top:26%;width:48px;height:48px;animation-delay:-2.6s"></i><i data-z="1.6" style="--m:url(assets/spk2.webp);left:78%;top:70%;width:20px;height:20px;animation-delay:-3.9s"></i><i data-z="1" style="--m:url(assets/star2.webp);left:90%;top:80%;width:38px;height:38px;animation-delay:-5.2s"></i><i data-z="1.2" style="--m:url(assets/ast1.webp);left:8%;top:82%;width:26px;height:26px;animation-delay:-6.5s"></i><i data-z="1.8" style="--m:url(assets/spk1.webp);left:60%;top:12%;width:16px;height:16px;animation-delay:-7.8s"></i><i class="d" data-z="1.0" style="left:30%;top:60%;width:6px;height:6px;animation-delay:-0.0s"></i><i class="d" data-z="1.3" style="left:70%;top:40%;width:6px;height:6px;animation-delay:-1.7s"></i><i class="d" data-z="1.6" style="left:48%;top:86%;width:6px;height:6px;animation-delay:-3.4s"></i><i class="d" data-z="1.9" style="left:18%;top:44%;width:6px;height:6px;animation-delay:-5.1s"></i></div>
 <div class="sheet">
  <header><a class="mark" href="#" aria-label="astralytics home"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4L56 41L94 50L56 59L50 96L44 59L6 50L44 41Z" fill="#1C1C1D"/><path d="M50 50L76 24L58 50L76 76L50 50L24 76L42 50L24 24Z" fill="#1C1C1D"/><circle cx="50" cy="50" r="4" fill="#f5efe6"/></svg><b>astralytics</b></a>
-  <nav><a href="#contact" data-v="contact">contact</a><a href="https://instagram.com/astralytics" target="_blank" rel="noopener" id="ig"><span class="ig-long">follow on </span>instagram</a></nav></header>
+  <nav><a href="#try" data-v="try">try it</a><a href="#contact" data-v="contact">contact</a><a href="https://instagram.com/astralytics" target="_blank" rel="noopener" id="ig"><span class="ig-long">follow on </span>instagram</a></nav></header>
  <main>
   <section class="view on" id="home" aria-label="astralytics">
    <h1 id="hero" aria-label="the universe is shifting everything in your favour"><span class="wd" style="--i:0" aria-hidden="true">the</span> <span class="wd" style="--i:1" aria-hidden="true">universe</span> <span class="wd" style="--i:2" aria-hidden="true">is</span> <span class="wd" style="--i:3" aria-hidden="true">shifting</span> <span class="wd" style="--i:4" aria-hidden="true">everything</span> <span class="wd" style="--i:5" aria-hidden="true">in</span> <span class="wd" style="--i:6" aria-hidden="true">your</span> <span class="wd" style="--i:7" aria-hidden="true">favour</span></h1>
-   <p class="lead">your personal cosmic intelligence.<br>a daily planner to align your days with your birth chart&nbsp;&amp;&nbsp;numerology.</p>
+   <p class="lead">your personal cosmic intelligence.<br>a tool to align your days with your birth chart&nbsp;&amp;&nbsp;numerology.</p>
    <a class="cta" href="https://chromewebstore.google.com/" target="_blank" rel="noopener" id="cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5a2 2 0 0 1 4 0V5h4a1 1 0 0 1 1 1v4h1.5a2 2 0 0 1 0 4H18v4a1 1 0 0 1-1 1h-4v-1.5a2 2 0 0 0-4 0V19H5a1 1 0 0 1-1-1v-4h1.5a2 2 0 0 0 0-4H4V6a1 1 0 0 1 1-1h4z" fill="currentColor"/></svg>add the extension to chrome</a>
+   <p class="alt">or <a href="#try">try it right here</a>, no log in</p>
    <p class="small">opens on every new tab. your details never leave your browser.</p>
+  </section>
+  <section class="view" id="try" aria-label="try astralytics">
+   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="wash" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="4" seed="21"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.9 0 0 0 -.04" result="a"/><feComposite in="d" in2="a" operator="in"/></filter></defs></svg>
+   <form id="tform" novalidate autocomplete="off" onsubmit="return false">
+    <div class="hd"><h1>try it</h1><p class="lead">tell us when you landed here. we'll read the rest.</p></div>
+    <label class="f"><span>what should we call you? (optional)</span><input id="tn" maxlength="30"></label>
+    <label class="f">
+<span>your email</span>
+<input id="te" type="email" inputmode="email" autocomplete="email" maxlength="120" required>
+</label>
+    <label class="f"><span>full name, as on your birth certificate (for your numbers, optional)</span><input id="tf" maxlength="120"></label>
+    <div class="duo2"><label class="f"><span>birth date</span><input id="td" type="date" min="1900-01-01" required></label><label class="f"><span>birth time</span><input id="tt" type="time"></label></div>
+    <label class="f"><span>birth place, or the nearest city</span><input id="tp" list="tcities" placeholder="start typing a city"></label><datalist id="tcities"></datalist>
+    <label class="tk"><input type="checkbox" id="tu"><span>i don't know my birth time</span></label>
+    <button class="cta go" id="tgo">read my sky</button>
+    <p id="tmsg" role="alert"></p>
+    <p class="sm pv">no account. we keep your email, name and birth date to send you your sky and updates. unsubscribe anytime.</p>
+   </form>
+   <div id="tapp" hidden></div>
   </section>
   <section class="view" id="contact" aria-label="contact">
    <h1>say hi</h1>
@@ -78,13 +136,23 @@ footer{min-height:44px;font-size:17px;color:var(--soft)}footer a{text-decoration
    <a class="back" href="#">← back</a>
   </section>
  </main>
- <footer><span>© astralytics</span><span>it's all written in the stars. go read yours.</span></footer>
+ <footer><span>© astralytics</span><span>it's all written in the stars. go read your sky.</span></footer>
 </div>
 <script>
-// one sheet, two views: the home page and contact, switched by the address
-function show(){const c=location.hash=='#contact';document.getElementById('home').classList.toggle('on',!c);document.getElementById('contact').classList.toggle('on',c);document.querySelector('[data-v=contact]').toggleAttribute('aria-current',c)}
+// one sheet, three views: home, try it and contact, switched by the address. the app part only loads when someone opens it
+let loading;const load=()=>loading??=['astronomy','cities','signs','words','try'].reduce((p,n)=>p.then(()=>new Promise((ok,no)=>{const s=document.createElement('script');s.src='try/'+n+'.js';s.onload=ok;s.onerror=no;document.head.append(s)})),Promise.resolve()).catch(()=>{loading=null;document.getElementById('tmsg').textContent='that didn\'t load. check your connection and open this page again.'});
+function show(){const h=location.hash.slice(1),v=h=='contact'||h=='try'?h:'home';['home','try','contact'].forEach(k=>document.getElementById(k).classList.toggle('on',k==v));document.querySelectorAll('[data-v]').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v==v));document.documentElement.classList.toggle('flow',v=='try');scrollTo(0,0);if(v=='try')load()}
 addEventListener('hashchange',show);show();
 // the stars drift a little with the cursor, deeper ones further
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;const H=document.getElementById('hero');if(H){H.style.setProperty('--bx',(x*120).toFixed(1)+'px');H.style.setProperty('--by',(y*80).toFixed(1)+'px')}document.querySelectorAll('.sky i').forEach(i=>{const z=+i.dataset.z;i.style.translate=(-x*28*z).toFixed(1)+'px '+(-y*22*z).toFixed(1)+'px'})});
+
+// sign-ups: the email is required, and each one goes to the google sheet. paste the apps script web app address here
+const SHEET_URL='';
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#tgo');if(!b)return;
+ const v=id=>(document.getElementById(id)||{}).value||'',em=v('te').trim(),M=document.getElementById('tmsg');
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){e.preventDefault();e.stopImmediatePropagation();M.textContent=em?'check your email address.':'add your email to read your sky.';document.getElementById('te').focus();return}
+ if(!v('td'))return;
+ if(SHEET_URL&&!b.dataset.sent){b.dataset.sent=1;fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:v('tn').trim(),email:em,dob:v('td'),time:document.getElementById('tu')&&document.getElementById('tu').checked?'unknown':v('tt'),city:v('tp').trim(),page:location.href.split('#')[0]})}).catch(()=>{delete b.dataset.sent})}
+},true);
 </script>
 </body></html>

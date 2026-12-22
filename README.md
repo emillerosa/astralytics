@@ -1,6 +1,6 @@
 # astralytics
 
-your personal cosmic intelligence. a chrome new tab planner built from your birth chart and your numerology.
+your personal cosmic intelligence. a chrome new tab tool built from your birth chart and your numerology.
 
 ## what it does
 - asks for name, birth date, time and city the first time it opens

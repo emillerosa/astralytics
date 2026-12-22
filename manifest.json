@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "astralytics",
   "short_name": "astralytics",
-  "description": "your personal cosmic intelligence. a new tab planner built from your birth chart and your numerology.",
+  "description": "your personal cosmic intelligence. a new tab tool built from your birth chart and your numerology.",
   "version": "1.0.0",
   "chrome_url_overrides": {
     "newtab": "index.html"

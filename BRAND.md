@@ -4,7 +4,7 @@ The living version is the "astralytics brand guide" doc. This copy keeps the rul
 
 ## The brand
 
-astralytics is your personal cosmic intelligence: a daily planner that reads your own birth chart and numbers and marks the right day for everything. The vibe is "it's written in the stars". It's minimal, handwritten, ink on paper.
+astralytics is your personal cosmic intelligence: a daily tool that reads your own birth chart and numbers and marks the right day for everything. The vibe is "it's written in the stars". It's minimal, handwritten, ink on paper.
 
 - Who it's for: people who love a sign. They open the app looking for one, and they're a little delusional about it in the best way.
 - What it promises: you already know what you want. we tell you when.
