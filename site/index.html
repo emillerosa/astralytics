@@ -29,6 +29,7 @@ h1{font:400 clamp(30px,3.6vw,60px)/1.18 Man,cursive;text-transform:uppercase;let
 .lead+.lead{margin-top:10px;color:var(--soft);font-size:16px}
 .cta{display:inline-flex;align-items:center;gap:10px;margin-top:60px;background:var(--ink);color:var(--bg);text-decoration:none;font:700 19px/1 Ale,sans-serif;padding:17px 34px;border-radius:var(--hand);transition:transform .2s}
 .cta:hover{transform:translateY(-2px) rotate(-.5deg)}.cta svg{width:20px;height:20px}
+.cta.main{font-size:21px;padding:18px 58px}
 .small{margin-top:20px;font-size:18px;text-wrap:balance;color:var(--soft)}
 #contact{max-width:640px;text-align:center;justify-items:center;gap:6px}
 #contact h1{font-size:clamp(46px,6vw,80px)}
@@ -98,13 +99,13 @@ footer{min-height:44px;font-size:17px;color:var(--soft)}footer a{text-decoration
 <div class="sky" aria-hidden="true"><i data-z="0.6" style="--m:url(assets/star1.webp);left:12%;top:22%;width:54px;height:54px;animation-delay:-0.0s"></i><i data-z="1.4" style="--m:url(assets/spk1.webp);left:22%;top:74%;width:22px;height:22px;animation-delay:-1.3s"></i><i data-z="0.8" style="--m:url(assets/star3.webp);left:86%;top:26%;width:48px;height:48px;animation-delay:-2.6s"></i><i data-z="1.6" style="--m:url(assets/spk2.webp);left:78%;top:70%;width:20px;height:20px;animation-delay:-3.9s"></i><i data-z="1" style="--m:url(assets/star2.webp);left:90%;top:80%;width:38px;height:38px;animation-delay:-5.2s"></i><i data-z="1.2" style="--m:url(assets/ast1.webp);left:8%;top:82%;width:26px;height:26px;animation-delay:-6.5s"></i><i data-z="1.8" style="--m:url(assets/spk1.webp);left:60%;top:12%;width:16px;height:16px;animation-delay:-7.8s"></i><i class="d" data-z="1.0" style="left:30%;top:60%;width:6px;height:6px;animation-delay:-0.0s"></i><i class="d" data-z="1.3" style="left:70%;top:40%;width:6px;height:6px;animation-delay:-1.7s"></i><i class="d" data-z="1.6" style="left:48%;top:86%;width:6px;height:6px;animation-delay:-3.4s"></i><i class="d" data-z="1.9" style="left:18%;top:44%;width:6px;height:6px;animation-delay:-5.1s"></i></div>
 <div class="sheet">
  <header><a class="mark" href="#" aria-label="astralytics home"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4L56 41L94 50L56 59L50 96L44 59L6 50L44 41Z" fill="#1C1C1D"/><path d="M50 50L76 24L58 50L76 76L50 50L24 76L42 50L24 24Z" fill="#1C1C1D"/><circle cx="50" cy="50" r="4" fill="#f5efe6"/></svg><b>astralytics</b></a>
-  <nav><a href="#try" data-v="try">try it</a><a href="#contact" data-v="contact">contact</a><a href="https://instagram.com/astralytics" target="_blank" rel="noopener" id="ig"><span class="ig-long">follow on </span>instagram</a></nav></header>
+  <nav><a href="#try" data-v="try">try it</a><a href="#contact" data-v="contact">contact</a></nav></header>
  <main>
   <section class="view on" id="home" aria-label="astralytics">
    <h1 id="hero" aria-label="the universe is shifting everything in your favour"><span class="wd" style="--i:0" aria-hidden="true">the</span> <span class="wd" style="--i:1" aria-hidden="true">universe</span> <span class="wd" style="--i:2" aria-hidden="true">is</span> <span class="wd" style="--i:3" aria-hidden="true">shifting</span> <span class="wd" style="--i:4" aria-hidden="true">everything</span> <span class="wd" style="--i:5" aria-hidden="true">in</span> <span class="wd" style="--i:6" aria-hidden="true">your</span> <span class="wd" style="--i:7" aria-hidden="true">favour</span></h1>
    <p class="lead">your personal cosmic intelligence.<br>a tool to align your days with your birth chart&nbsp;&amp;&nbsp;numerology.</p>
-   <a class="cta" href="https://chromewebstore.google.com/" target="_blank" rel="noopener" id="cta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5a2 2 0 0 1 4 0V5h4a1 1 0 0 1 1 1v4h1.5a2 2 0 0 1 0 4H18v4a1 1 0 0 1-1 1h-4v-1.5a2 2 0 0 0-4 0V19H5a1 1 0 0 1-1-1v-4h1.5a2 2 0 0 0 0-4H4V6a1 1 0 0 1 1-1h4z" fill="currentColor"/></svg>add the extension to chrome</a>
-   <p class="alt">or <a href="#try">try it right here</a>, no log in</p>
+   <a class="cta main" href="#try">see how</a>
+   <p class="alt">or <a href="https://chromewebstore.google.com/" target="_blank" rel="noopener" id="cta">add the extension to chrome</a></p>
    <p class="small">opens on every new tab. your details never leave your browser.</p>
   </section>
   <section class="view" id="try" aria-label="try astralytics">
@@ -112,17 +113,13 @@ footer{min-height:44px;font-size:17px;color:var(--soft)}footer a{text-decoration
    <form id="tform" novalidate autocomplete="off" onsubmit="return false">
     <div class="hd"><h1>try it</h1><p class="lead">tell us when you landed here. we'll read the rest.</p></div>
     <label class="f"><span>what should we call you? (optional)</span><input id="tn" maxlength="30"></label>
-    <label class="f">
-<span>your email</span>
-<input id="te" type="email" inputmode="email" autocomplete="email" maxlength="120" required>
-</label>
     <label class="f"><span>full name, as on your birth certificate (for your numbers, optional)</span><input id="tf" maxlength="120"></label>
     <div class="duo2"><label class="f"><span>birth date</span><input id="td" type="date" min="1900-01-01" required></label><label class="f"><span>birth time</span><input id="tt" type="time"></label></div>
     <label class="f"><span>birth place, or the nearest city</span><input id="tp" list="tcities" placeholder="start typing a city"></label><datalist id="tcities"></datalist>
     <label class="tk"><input type="checkbox" id="tu"><span>i don't know my birth time</span></label>
     <button class="cta go" id="tgo">read my sky</button>
     <p id="tmsg" role="alert"></p>
-    <p class="sm pv">no account. we keep your email, name and birth date to send you your sky and updates. unsubscribe anytime.</p>
+    <p class="sm pv">no account. your details stay on this page and disappear when you close it.</p>
    </form>
    <div id="tapp" hidden></div>
   </section>
@@ -146,13 +143,6 @@ addEventListener('hashchange',show);show();
 // the stars drift a little with the cursor, deeper ones further
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;const H=document.getElementById('hero');if(H){H.style.setProperty('--bx',(x*120).toFixed(1)+'px');H.style.setProperty('--by',(y*80).toFixed(1)+'px')}document.querySelectorAll('.sky i').forEach(i=>{const z=+i.dataset.z;i.style.translate=(-x*28*z).toFixed(1)+'px '+(-y*22*z).toFixed(1)+'px'})});
 
-// sign-ups: the email is required, and each one goes to the google sheet. paste the apps script web app address here
-const SHEET_URL='';
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#tgo');if(!b)return;
- const v=id=>(document.getElementById(id)||{}).value||'',em=v('te').trim(),M=document.getElementById('tmsg');
- if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){e.preventDefault();e.stopImmediatePropagation();M.textContent=em?'check your email address.':'add your email to read your sky.';document.getElementById('te').focus();return}
- if(!v('td'))return;
- if(SHEET_URL&&!b.dataset.sent){b.dataset.sent=1;fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({name:v('tn').trim(),email:em,dob:v('td'),time:document.getElementById('tu')&&document.getElementById('tu').checked?'unknown':v('tt'),city:v('tp').trim(),page:location.href.split('#')[0]})}).catch(()=>{delete b.dataset.sent})}
-},true);
+
 </script>
 </body></html>
