@@ -1,0 +1,5 @@
+astralytics uses:
+- astronomy-engine by Donald Cross, MIT licence (astronomy.js)
+- city-timezones city list, MIT licence (cities.js)
+- Mansalva and Alegreya fonts, SIL Open Font Licence 1.1 (fonts/)
+- astrological glyph font subset, SIL Open Font Licence 1.1 (fonts/glyphs.woff2)
